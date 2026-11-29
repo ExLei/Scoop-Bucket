@@ -1,5 +1,5 @@
 {
-    "version": "0.9.0",
+    "version": "0.10.0",
     "description": "面向 Windows 的高性能截图、标注、OCR 与桌面贴图工具 (便携版) | A high-performance screenshot, annotation, OCR and pin tool for Windows (Portable)",
     "homepage": "https://github.com/mosheng1/CitePix-feedback",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mosheng1/CitePix-feedback/releases/download/v0.9.0/CitePix-0.9.0-x64.zip",
-            "hash": "69c5802f5800a9e4d3bdb5138de314f75f22c4baffe3d2f1eba5e98e970c281c"
+            "url": "https://github.com/mosheng1/CitePix-feedback/releases/download/v0.10.0/CitePix-0.10.0-x64.zip",
+            "hash": "5d7d7fc251da8d4a2a9e7fbd47fa56a137e20b6e8cb84fb0bb49e05e0f6577ab"
         }
     },
     "uninstaller": {
