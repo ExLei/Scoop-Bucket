@@ -1,5 +1,5 @@
 {
-    "version": "0.6.9-rc.1",
+    "version": "0.6.10-rc.1",
     "description": "FluxDown 预览版 - Rust 驱动的多协议下载管理器（便携版，含最新功能但可能不稳定）| A modern multi-protocol download manager (Preview, Portable)",
     "homepage": "https://github.com/zerx-lab/FluxDown",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.9-rc.1/FluxDown-0.6.9-rc.1-windows-x64-portable.zip",
-            "hash": "cc8505595c06cf6ded02964045bd9e136ec2597a9ec7ae634fb450b789ab4a2b"
+            "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.10-rc.1/FluxDown-0.6.10-rc.1-windows-x64-portable.zip",
+            "hash": "adbf9bdeab065c3fddec76ab40c5d3e221f5a3c35220dd8542b4284139cdb3e7"
         },
         "arm64": {
-            "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.9-rc.1/FluxDown-0.6.9-rc.1-windows-arm64-portable.zip",
-            "hash": "2396de5d6278f4b6c12584b01d166d1a9aa1a662b31bf2e98f4964b82bca1d81"
+            "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.10-rc.1/FluxDown-0.6.10-rc.1-windows-arm64-portable.zip",
+            "hash": "b40b86f73f12349a91363fb665ba14b35398ad8ab67223841cb3c17f517f1a19"
         }
     },
     "pre_install": [
