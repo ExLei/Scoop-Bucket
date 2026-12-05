@@ -1,5 +1,5 @@
 {
-    "version": "2.1.0",
+    "version": "2.1.1",
     "description": "Task Explorer - 高级任务管理器，深度洞察进程行为，支持内核驱动级监控 | An advanced Task Manager with deep process analysis and kernel driver monitoring",
     "homepage": "https://github.com/DavidXanatos/TaskExplorer",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/DavidXanatos/TaskExplorer/releases/download/v2.1.0/TaskExplorer-v2.1.0.exe",
-            "hash": "7ee7e9813b8c9369eaf72e67aa35f0fa1e8e20b01af235ef8c352f7325735d23"
+            "url": "https://github.com/DavidXanatos/TaskExplorer/releases/download/v2.1.1/TaskExplorer-v2.1.1.exe",
+            "hash": "01c5fafaa6cbc677bf31090fdfc19aa6ed0720c8c4748098f34fd49315847b9c"
         }
     },
     "pre_install": [
