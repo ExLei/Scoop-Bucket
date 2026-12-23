@@ -1,12 +1,12 @@
 {
-    "version": "2.9.17",
+    "version": "2.9.19",
     "description": "Codex++ - OpenAI Codex / ChatGPT 桌面应用的外部启动器与管理工具，支持供应商切换、协议转换、会话管理与界面增强 | An external launcher and management tool for the OpenAI Codex / ChatGPT desktop app",
     "homepage": "https://github.com/BigPizzaV3/CodexPlusPlus",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.17/CodexPlusPlus-2.9.17-windows-x64.zip",
-            "hash": "7c861b9008d346694fff43e1cb948506382d9e8d21856f6a1962ddf8301d6f82"
+            "url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.19/CodexPlusPlus-2.9.19-windows-x64.zip",
+            "hash": "1af3d0d84f4ebfd9a4122d095734fb40c25d47439ce27fde8f3e5e1727c1399a"
         }
     },
     "uninstaller": {
