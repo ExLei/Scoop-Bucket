@@ -68,8 +68,10 @@
         "skin\\user"
     ],
     "checkver": {
-        "url": "https://www.tbtool.cn/download/",
-        "regex": "最新版本：([\\d.]+)"
+        "url": "https://tbtool.dawnstd.cn/",
+        "script": "[Uri]::UnescapeDataString($page)",
+        "regex": "direct:\\s*\"https://apac\\.tualatin\\.club/图吧工具箱(\\d{4})(\\d{2})安装包\\.exe\"",
+        "replace": "$1.$2"
     },
     "autoupdate": {
         "architecture": {
@@ -85,7 +87,7 @@
         "图吧工具箱说明:",
         "  - 官网: https://www.tbtool.cn （备用: https://tbtool.dawnstd.cn）",
         "  - 内置 80+ 硬件检测工具，分类存放于 tools/ 目录，工具列表与硬件天梯图由主程序统一管理",
-        "  - 更新请使用工具箱内置\"检查更新\"，或通过 scoop update 更新",
+        "  - scoop update 跟随备用官网提供的安装包直链，版本可能晚于主站网盘版",
         "",
         "数据持久化:",
         "  - 主程序设置通过 persist/Config.ini 持久化（皮肤、显示选项等）",
@@ -93,6 +95,6 @@
         "",
         "安全提醒（来自官方更新日志）:",
         "  - 必应搜索到的\"图吧工具箱\"下载站均为假冒（银狐木马），真官网 2025 年 4 月起被必应屏蔽",
-        "  - 官方不会通过夸克网盘、迅雷网盘分发，仅提供 123 网盘与官网直链"
+        "  - 官方不会通过夸克网盘、迅雷网盘分发"
     ]
 }

@@ -36,14 +36,14 @@ scoop install exlei/{软件包ID}
 | Codex++ | Codex++ - OpenAI Codex / ChatGPT 桌面应用的外部启动器与管理工具，支持供应商切换、协议转换、会话管理与界面增强 | `%APPDATA%\Codex++` |
 | QuickClipboard | 剪贴板管理工具 (便携版)，支持文本/图片/文件历史、截图/OCR | `persist\data` |
 | CitePix | 高性能截图、标注、OCR 与桌面贴图工具 (便携版，Rust 构建，原 PixKeep) | `persist\CitePixData` |
-| FluxDown | Rust 驱动的多协议下载管理器（便携版，开源 AGPL-3.0，支持 x64/arm64）| `persist\flux_down.db等` |
-| FluxDown Preview | FluxDown 预览版（pre-release），抢先体验最新功能（便携版，开源 AGPL-3.0，支持 x64/arm64）| `persist\portable_data` |
-| FluxDown CLI | FluxDown 命令行客户端，远程管理下载任务（支持 x64/arm64）| - |
-| Watt Toolkit | Watt Toolkit (原名 Steam++) - 开源跨平台的多功能游戏工具箱，集成网络加速、账号切换、库存管理等功能 | `persist\AppData` |
+| FluxDown 0.6.14 | 多协议下载管理器（便携版，支持 x64/arm64）。`scoop install exlei/zerx.FluxDown` | `persist\portable_data` |
+| FluxDown Preview 0.6.15-rc.1 | FluxDown 预览版（便携版，支持 x64/arm64）。`scoop install exlei/zerx.FluxDown.Preview` | `persist\portable_data` |
+| FluxDown CLI 0.6.14 | 通过命令行远程管理 FluxDown 下载任务（支持 x64/arm64）。`scoop install exlei/zerx.FluxDown-CLI` | - |
+| Watt Toolkit 3.4.0 | 原名 Steam++，支持网络加速、账号切换和库存管理（x64 JIT 版，支持插件）。`scoop install exlei/WattToolkit` | `persist\AppData` |
 | Velotype | 基于 Rust + GPUI 的原生 Markdown 编辑器（便携版），支持所见即所得与源码编辑双模式 | `persist\data` |
 | Bili23-Downloader | 开源、免费、跨平台的 B 站视频下载工具，支持多线程加速、音视频分离、弹幕元数据获取、自定义命名与分类 | `persist\data` |
 | BootICE | BootICE - USB启动盘制作/引导维护工具 MBR/PBR编辑及BCD配置管理 | - |
-| Context Menu Manager Plus | Context Menu Manager Plus - Windows 右键菜单管理工具，支持新菜单监控、传统菜单管理、Win11 新菜单管理、Shell Extension 探测等功能 | `%ProgramData%\ContextMenuMgr\` |
+| Context Menu Manager Plus 1.9.2 | 管理 Windows 传统菜单和 Win11 右键菜单，需 .NET 10 Desktop Runtime（x64）。`scoop install exlei/ContextMenuManagerPlus` | 程序目录下的 `Data`，更新或卸载前请备份 |
 | ExHyperV 1.5.1 | Hyper-V 图形化管理工具，支持 GPU 分区、PCIe 直通和虚拟机高级配置；安装：`scoop install exlei/ExHyperV` | `%LOCALAPPDATA%\ExHyperV\Config.xml` |
 | mpv-lazy | 全格式视频播放懒人包，基于 mpv 播放器集成大量配置和脚本 | - |
 | Rayburst | 全功能下载管理器（原 Motrix Next），支持 HTTP/FTP/SFTP/BitTorrent/Magnet 及 HLS/DASH 流媒体下载 | `persist\RoamingData`, `persist\LocalData` |
@@ -56,13 +56,13 @@ scoop install exlei/{软件包ID}
 | XDown | 免费无广告的专业文件下载与分享工具，支持 HTTP/BitTorrent/FTP/Magnet 等多种协议 | `persist\LocalData`, `persist\RoamingData`, `persist\LocalDotData` |
 | Game Cheats Manager | 游戏修改器管理工具，集成多来源修改器搜索、下载、自动更新等功能 | `persist\data` |
 | Game Save Manager | 游戏存档管理工具，支持自动检测、备份、还原游戏存档，集成 PCGamingWiki 数据库 | `persist\data` |
-| 123云盘 | 123云盘，一款空间大、不限速、专注大文件传输分发的云存储服务产品 | `persist\AppData` |
+| 123云盘 3.3.6.0 | 云存储客户端，支持大文件传输与分享。`scoop install exlei/123Pan` | `persist\AppData`, `persist\LocalAppData` |
 | 阿里云盘 | 阿里云盘，一款速度快、不打扰、够安全、易于分享的网盘 | `persist\AppData` |
 | 夸克 | 夸克浏览器，学习、工作、生活的高效拍档 | `persist\LocalAppData`, `persist\AppData` |
 | 百度网盘 | 百度网盘，百度的一款云存储客户端 | `persist\BaiduNetdisk_Data` |
 | HMCL | HMCL - 多功能、跨平台的 Minecraft 启动器 | `persist\data` |
 | PCL2-CE | PCL 社区版 - Minecraft Java 版启动器，基于 PCL 开源代码二次开发的社区版本 | `persist\data` |
-| 图吧工具箱 | DIY 爱好者的硬件检测工具合集，集成 CPU/显卡/内存/硬盘检测、烤机、信息查询等 80+ 工具 | `persist\Config.ini`, `persist\skin\user` |
+| 图吧工具箱 2026.08 | 硬件检测工具合集，跟随[官方备用站](https://tbtool.dawnstd.cn/)的直链版本，可能晚于网盘版。`scoop install exlei/tbtool` | `persist\Config.ini`, `persist\skin\user` |
 | 流氓软件克星 | 扫描和清理 Windows 流氓右键菜单、自启动、计划任务、服务、浏览器插件和文件关联残留的小工具 | `persist\流氓软件克星数据` |
 | PDF24 Creator | 免费离线的 PDF 工具箱，集成合并、拆分、压缩、转换、OCR、阅读器等工具（PDF 虚拟打印机需管理员权限安装） | `persist\tessdata` |
 | optimizerDuck | 开源 Windows 优化工具，集成系统优化、隐私调整与内置管理工具（启动项、计划任务、磁盘清理、预装应用卸载），所有更改支持一键还原（支持 x64/arm64，需管理员权限） | `persist\local` |
